@@ -1,0 +1,247 @@
+/* ===================== */
+/* Reset */
+/* ===================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===================== */
+/* Base Styles */
+/* ===================== */
+body {
+    font-family: "Source Sans 3", sans-serif;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* ===================== */
+/* Layout */
+/* ===================== */
+header {
+    background:
+        radial-gradient(
+            circle 400px at top left,
+            rgba(88, 110, 255, 0.7),
+            transparent 75%
+        ),
+        radial-gradient(
+            circle 300px at right center,
+            rgba(185, 90, 255, 0.6),
+            transparent 80%
+        ),
+        #061b2d;
+}
+
+/* ===================== */
+/* Spacing Utilities */
+/* ===================== */
+.py-30 {
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+.py-20 {
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+.px-25{
+    padding-right: 25px;
+    padding-left: 25px;
+}
+.px-30{
+    padding-right: 30px;
+    padding-left: 30px;
+}
+.py-10{
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+.px-20 {
+    padding-left: 20px;
+    padding-right: 20px;
+}
+.mb-20{
+    margin-bottom: 20px;
+}
+.mb-30{
+    margin-bottom: 20px;
+}
+.mb-5{
+    margin-bottom: 5px;
+}
+.me-10{
+    margin-right: 10px;
+}
+.mt-100{
+    margin-top: 100px;
+}
+/* ===================== */
+/* Flex Utilities */
+/* ===================== */
+.d-flex {
+    display: flex;
+}
+
+.flex-wrap {
+    flex-wrap: wrap;
+}
+
+.justify-between {
+    justify-content: space-between;
+}
+
+.align-center {
+    align-items: center;
+}
+.gap-20{
+    gap: 20px;
+}
+.gap-10{
+    gap: 10px;
+}
+.d-none {
+    display: none;
+}
+
+/* ===================== */
+/* Text Utilities */
+/* ===================== */
+.text-center {
+    text-align: center;
+}
+
+.text-underline {
+    text-decoration: underline;
+}
+
+/* ===================== */
+/* Font Sizes */
+/* ===================== */
+.txt-85  { font-size: 85px; }
+.txt-50 { font-size: 50px; }
+.txt-30 {font-size: 30px;}
+.txt-26  { font-size: 26px; }
+.txt-24  { font-size: 24px; }
+.txt-22  { font-size: 22px; }
+.txt-20  { font-size: 20px; }
+.txt-17  { font-size: 17px; }
+.txt-12  { font-size: 12px; }
+/* ===================== */
+/* Font Wights */
+/* ===================== */
+.font-bold{
+    font-size: 700;
+}
+.font-regular{
+    font-size: 400;
+}
+/* ===================== */
+/* Colors */
+/* ===================== */
+.text-white {
+    color: #fff;
+}
+
+.text-blue {
+    color: #475AFF;
+}
+
+.text-blue-600 {
+    color: #475AFFA6;
+}
+
+.text-gray-98 {
+    color: rgba(98, 98, 98, 1);
+}
+
+.text-gray-159 {
+    color: rgba(159, 159, 159, 1);
+}
+
+.text-gray-162 {
+    color: rgba(162, 162, 162, 1);
+}
+
+.text-gray-166 {
+    color: rgba(166, 166, 166, 1);
+}
+
+/* ===================== */
+/* Backgrounds & Borders */
+/* ===================== */
+.bg-blue {
+    background-color: #475AFF;
+}
+.bg-transparent{
+    background-color: transparent;
+}
+.border-none{
+    border: none;
+    outline: none;
+}
+.border-white {
+    border: 2px solid #fff;
+}
+
+.border-white-light {
+    border: 1px solid rgba(255, 255, 255, 0.24);
+}
+
+.border-radius-25{
+    border-radius: 25px;
+}
+/* ===================== */
+/* Widths and Heights */
+/* ===================== */
+
+.w-full{
+    width: 100%;
+}
+/* ===================== */
+/* Media Queries */
+/* ===================== */
+
+/* sm */
+@media (min-width: 640px) {}
+
+/* md */
+@media (min-width: 768px) {
+    .w-md-half{
+        width: calc(50% - 10px);
+    }
+}
+
+/* lg */
+@media (min-width: 1024px) {
+    .px-lg-80{
+        padding-left: 80px;
+        padding-right: 80px;
+    }
+    .py-lg-50 {
+    padding-top: 50px;
+    padding-bottom: 50px;
+    }
+    .txt-lg-100 { font-size: 100px; }
+}
+
+/* xl */
+@media (min-width: 1280px) {
+.px-xl-180 {
+    padding-left: 180px;
+    padding-right: 180px;
+}
+
+.py-xl-150 {
+    padding-top: 150px;
+    padding-bottom: 150px;
+}
+.w-xl-25{
+    width: calc(25% - 15px);
+}
+}
+
+/* 2xl */
+@media (min-width: 1536px) {}
