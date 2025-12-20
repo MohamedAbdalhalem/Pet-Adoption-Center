@@ -39,7 +39,7 @@
             </div>
         </div>
     </header>
-    <main>
+    <main class="relative">
         <section class="py-20 px-30 px-lg-80 py-lg-50 px-xl-180 py-xl-150">
             <h3 class="txt-lg-85 txt-40 font-bold">Meet Our Friends</h3>
             <div class="d-flex align-center gap-20 flex-wrap mb-30">
@@ -55,7 +55,7 @@
                         <img class="w-full d-block h-full" src="./Images/3ec2f8e93299b9173f5a66ed0648f0b72bb24e4b.jpg" alt="">
                     </div>
                     <div class="w-3-4 p-20">
-                        <h3 class="txt-26 font-bold mb-5">Barksalot <i class="fa-regular fa-envelope text-blue-600 ms-10"></i></h3>
+                        <h3 class="txt-26 font-bold mb-5">Barksalot <i class="open-form fa-regular fa-envelope text-blue-600 ms-10 pointer"></i></h3>
                         <p class="font-regular text-gray-98 mb-10">Barksalot is a sweet and lovable 3 year old ball of fluff. He loves carrots, celery, and playing fetch.</p>
                         <span class="txt-12 font-regular">2 years old</span>
                     </div>
@@ -66,7 +66,7 @@
                         <img class="w-full d-block h-full " src="./Images/22fa53517c297ded178b6a1ef6428417c34a4233.jpg" alt="">
                     </div>
                     <div class="w-3-4 p-20">
-                        <h3 class="txt-26 font-bold mb-5">Meowsalot <i class="fa-regular fa-envelope text-blue-600 ms-10"></i></h3>
+                        <h3 class="txt-26 font-bold mb-5">Meowsalot <i  class="open-form fa-regular fa-envelope text-blue-600 ms-10 pointer"></i></h3>
                         <p class="font-regular text-gray-98 mb-10">Meowsalot is the most talkative cat we’ve ever come across. Constant meowing, chirping and purring!</p>
                         <span class="txt-12 font-regular">1 year old</span>
                     </div>
@@ -77,7 +77,7 @@
                         <img class="w-full d-block h-full object-fill" src="./Images/25f85611d7a01efdf96712667d38b9f111866ec1.jpg" alt="">
                     </div>
                     <div class="w-3-4 p-20">
-                        <h3 class="txt-26 font-bold mb-5">Woof<i class="fa-regular fa-envelope text-blue-600 ms-10"></i></h3>
+                        <h3 class="txt-26 font-bold mb-5">Woof<i class="open-form fa-regular fa-envelope text-blue-600 ms-10 pointer"></i></h3>
                         <p class="font-regular text-gray-98 mb-10">Woof is a very talkative and sweet pup. She loves beets, plums, cuddles and jumping over low fences.p>
                         <span class="txt-12 font-regular">Less than a year old</span>
                     </div>
@@ -88,14 +88,35 @@
                         <img class="w-full d-block h-full object-fill" src="./Images/c1948f5a3a327afb9064e676b29d117a66e362f4.jpg" alt="">
                     </div>
                     <div class="w-3-4 p-20">
-                        <h3 class="txt-26 font-bold mb-5">Purrsloud <i class="fa-regular fa-envelope text-blue-600 ms-10"></i></h3>
+                        <h3 class="txt-26 font-bold mb-5">Purrsloud <i class="open-form fa-regular fa-envelope text-blue-600 ms-10 pointer"></i></h3>
                         <p class="font-regular text-gray-98 mb-10">Purrsloud has the loudest and most relaxing purr that’s come through our center. Come hear it yourself.</p>
                         <span class="txt-12 font-regular">4 years old</span>
                     </div>
                 </div>
             </div>
         </section>
+        <!-- section for form -->
+         <section id="cover" class="absolute w-full h-full bg-gray-500 top-0 d-none justify-center align-center">
+            <div id="form" class="d-flex flex-wrap shadow-sm w-lg-1-2 w-9-10 bg-white">
+                <div class="w-full w-lg-40 relative">
+                    <img class="d-block h-150 h-lg-full object-fill w-full" src="./Images/3ec2f8e93299b9173f5a66ed0648f0b72bb24e4b.jpg" alt="">
+                    <div class="px-20 py-10 w-full absolute bottom-0 bg-blur">
+                        <p class="txt-15 font-regular">Thank you for your interest in</p>
+                        <h6 class="font-regular txt-36 ">Barksalot.</h6>
+                    </div>
+                </div>
+                <form class="w-full w-lg-60 p-30" action="">
+                    <i id="close" class="fa-solid fa-close mb-20 ms-auto d-block w-fit text-gray-159 txt-20 pointer"></i>
+                    <input type="text" placeholder="Name">
+                    <input type="email" placeholder="Email Address">
+                    <input type="text" placeholder="What is the word for a baby dog?">
+                    <textarea rows="10" name="" id="" placeholder="Comment (optional)"></textarea>
+                    <button type="button" class="border-none bg-blue px-25 py-10 border-radius-25 text-white ms-auto d-block pointer">submit</button>  
+                </form>
+            </div>
+         </section>
     </main>
+    <footer class="py-20 px-30 px-lg-80 px-xl-180 text-center txt-14">© 2025 Fake Adoption Center. All rights reserved.</footer>
     <script src="./Js/script.js"></script>
 </body>
 </html>

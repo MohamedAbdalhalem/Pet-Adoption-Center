@@ -17,7 +17,15 @@ body {
 a {
     text-decoration: none;
 }
-
+input,textarea{
+    display: block;
+    margin-bottom: 10px;
+    border: none;
+    outline: none;
+    border: 1px solid rgba(0, 0, 0, 0.09);
+    padding: 10px 15px;
+    width: 100%;
+}
 /* ===================== */
 /* Layout */
 /* ===================== */
@@ -47,6 +55,9 @@ header {
 /* ===================== */
 .p-20{
     padding: 20px;
+}
+.p-30{
+    padding: 30px;
 }
 .py-30 {
     padding-top: 30px;
@@ -89,6 +100,7 @@ header {
 }
 .ms-10 { margin-left: 10px;}
 .mt-30{ margin-top: 30px; }
+.ms-auto {margin-left: auto;}
 /* ===================== */
 /* Flex Utilities */
 /* ===================== */
@@ -103,7 +115,9 @@ header {
 .justify-between {
     justify-content: space-between;
 }
-
+.justify-center{
+    justify-content: center;
+}
 .align-center {
     align-items: center;
 }
@@ -121,6 +135,13 @@ header {
 }
 .d-block{ display: block; }
 /* ===================== */
+/* poistions */
+/* ===================== */
+.absolute{position: absolute;}
+.relative{position: relative;}
+.top-0 { top: 0;}
+.bottom-0 {bottom: 0;}
+/* ===================== */
 /* Text Utilities */
 /* ===================== */
 .text-center {
@@ -130,19 +151,25 @@ header {
 .text-underline {
     text-decoration: underline;
 }
-
+/* ===================== */
+/* cursoie */
+/* ===================== */
+.pointer{cursor: pointer;}
 /* ===================== */
 /* Font Sizes */
 /* ===================== */
 .txt-50 { font-size: 50px; }
 .txt-40 { font-size: 40px;}
+.txt-36 {font-size: 36px;}
 .txt-30 {font-size: 30px;}
-.txt-26  { font-size: 26px; }
-.txt-24  { font-size: 24px; }
-.txt-22  { font-size: 22px; }
-.txt-20  { font-size: 20px; }
-.txt-17  { font-size: 17px; }
-.txt-12  { font-size: 12px; }
+.txt-26 { font-size: 26px; }
+.txt-24 { font-size: 24px; }
+.txt-22 { font-size: 22px; }
+.txt-20 { font-size: 20px; }
+.txt-17 { font-size: 17px; }
+.txt-15 {font-size: 15px;}
+.txt-14 {font-size: 14px;}
+.txt-12 { font-size: 12px; }
 /* ===================== */
 /* Font Wights */
 /* ===================== */
@@ -186,11 +213,19 @@ header {
 /* ===================== */
 /* Backgrounds & Borders */
 /* ===================== */
+.bg-white{ background-color: #fff; }
 .bg-blue {
-    background-color: #475AFF;
+    background-color: rgb(71, 90, 255);
 }
+.bg-blur{
+    background-color: rgba(255, 255, 255, 0.63);
+    backdrop-filter: blur(4px);
+ }
 .bg-transparent{
     background-color: transparent;
+}
+.bg-gray-500{
+    background-color: rgb(255, 255, 255,0.5);
 }
 .border-none{
     border: none;
@@ -209,19 +244,23 @@ header {
 /* Shadows */
 /* ===================== */
 .shadow-md { box-shadow: 2px 2px 5px 0px rgba(0,0,0,0.08);;}
+.shadow-sm {box-shadow: 0px 0px 10px 5px rgba(0,0,0,0.07);}
 /* ===================== */
 /* Widths and Heights */
 /* ===================== */
-
+.w-fit { width: fit-content; } 
 .w-full{
     width: 100%;
 }
 .w-1-4{
     width: 25%;
 }
+.w-9-10{width: 90%;}
+.w-1-2{ width: 50%; }
 .w-3-4{
     width: 75%;
 }
+.h-150{height: 300px;}
 .h-full{ height: 100%; }
 /* ===================== */
 /* Media Queries */
@@ -253,6 +292,12 @@ header {
     .w-lg-half{
         width: calc(50% - 10px);
     }
+    .w-lg-40{
+        width: 40%;
+    }
+    .w-lg-60{ width: 60%; }
+    .w-lg-1-2{ width: 50%; }
+    .h-lg-full{ height: 100%; }
 }
 
 /* xl */
